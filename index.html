@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>K-Means Clustering Playground</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app">
+<header>
+<h1>K-Means Clustering Playground</h1>
+<p class="subtitle">
+Interactive unsupervised learning demo — built by Iqbal Sofi
+</p>
+</header>
+
+<main>
+<section class="left-panel card">
+<h2>Canvas</h2>
+<p class="hint">
+Click inside the square to add data points. Then choose K and run
+K-means.
+</p>
+<div class="canvas-wrapper">
+<canvas id="plot" width="420" height="420"></canvas>
+</div>
+</section>
+
+<section class="right-panel">
+<div class="card">
+<h2>Controls</h2>
+
+<div class="field">
+<label for="k">Number of clusters (K)</label>
+<input type="range" id="k" min="1" max="6" value="3" />
+<span id="k-value">3</span>
+</div>
+
+<div class="field small-gap">
+<button id="run-btn">Run K-Means</button>
+</div>
+
+<div class="field small-gap">
+<button id="step-btn">Step Iteration</button>
+</div>
+
+<div class="field small-gap">
+<button id="reset-btn">Reset Points</button>
+</div>
+</div>
+
+<div class="card">
+<h2>Algorithm Status</h2>
+<p id="status">Add some points by clicking on the canvas.</p>
+<ul class="legend">
+<li><span class="legend-dot legend-point"></span> Data points</li>
+<li><span class="legend-dot legend-center"></span> Cluster centers</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>What is K-Means?</h2>
+<p>
+K-means is an unsupervised learning algorithm that groups data
+points into <strong>K clusters</strong>. It works by alternating
+between:
+</p>
+<ol>
+<li>Assigning each point to the nearest cluster center.</li>
+<li>Recomputing each center as the mean of its assigned points.</li>
+</ol>
+<p>
+This playground visualizes those steps so you can build intuition
+about how clustering works.
+</p>
+</div>
+</section>
+</main>
+
+<footer>
+<p>Made as an educational ML demo for portfolio use.</p>
+</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
